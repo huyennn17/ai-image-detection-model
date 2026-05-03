@@ -1,0 +1,5 @@
+CIFAKE/
+GENIMAGE/
+.ipynb_checkpoints/
+runs/
+yolo_cls_data/
